@@ -1,6 +1,6 @@
 ### Nema 11 Stepper Mount for 20x40mm extrusion
 
-Stepper mount for 6mm synchronous belt (e.g., GT2) drive with belt return within 20x40mm extrusion channel of
+Stepper mount for 6mm synchronous belt (e.g., GT2) drive attaches to one end of of
 [standard 20x40mm aluminum extrusion](http://us.misumi-ec.com/vona2/detail/110302684350/?Inch=0&CategorySpec=00000042747%3A%3Ab) 
 or [MakerSlide extrusions](https://www.inventables.com/technologies/makerslide).
 
@@ -14,7 +14,7 @@ or [MakerSlide extrusions](https://www.inventables.com/technologies/makerslide).
 Stepper mount is 3D printable in PLA and has the following features:
 
 * **integrated thermal isolation washers** allows PLA mount to be used with steppers as hot as 135&deg;F. Decrease stepper driver current or change 3DP filament material to stay below [HDT](https://en.wikipedia.org/wiki/Heat_deflection_temperature).
-* **return channel belt idler**channel and can be attached to extrusion with a pair of M5 screws
+* **belt idler** guides belt into extrusion channel used as belt return
 * **Fasten with pair of M5 screws** on side or bottom of mount.
 * **belt-tensioning slots** accommodate a flathead screwdriver used as a lever
 * **MakerSlide channel** allow mount to be used for standard or MakerSlide extrusions
