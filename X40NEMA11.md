@@ -1,14 +1,14 @@
 ### Nema 11 Stepper Mount for 20x40mm extrusion
 
-Stepper mount for 6mm synchronous belt (e.g., GT2) drive with belt return within 20x40mm extrusion channel.
-Works with [standard 20x40mm aluminum extrusion](http://us.misumi-ec.com/vona2/detail/110302684350/?Inch=0&CategorySpec=00000042747%3A%3Ab) 
-as well as [MakerSlide extrusions](https://www.inventables.com/technologies/makerslide).
+Stepper mount for 6mm synchronous belt (e.g., GT2) drive with belt return within 20x40mm extrusion channel of
+[standard 20x40mm aluminum extrusion](http://us.misumi-ec.com/vona2/detail/110302684350/?Inch=0&CategorySpec=00000042747%3A%3Ab) 
+or [MakerSlide extrusions](https://www.inventables.com/technologies/makerslide).
 
 <a href="https://raw.githubusercontent.com/wiki/firepick/FireSlide/images/X40NEMA11.jpg">
     <img src="https://raw.githubusercontent.com/wiki/firepick/FireSlide/images/X40NEMA11.jpg" height=200px></a>
 
+* [X40NEMA11 right mount (shown above)](https://github.com/firepick/FireSlide/blob/master/STL/X40NEMA11R.stl)
 * [X40NEMA11 left mount](https://github.com/firepick/FireSlide/blob/master/STL/X40NEMA11L.stl)
-* [X40NEMA11 right mount](https://github.com/firepick/FireSlide/blob/master/STL/X40NEMA11R.stl)
 
 ### Function
 Stepper mount is 3D printable in PLA and has the following features:
