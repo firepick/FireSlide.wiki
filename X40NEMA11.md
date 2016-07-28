@@ -1,8 +1,8 @@
 ### Nema 11 Stepper Mount for 20x40mm extrusion
 
 Stepper mount for 6mm synchronous belt (e.g., GT2) drive attaches to one end of of
-[standard 20x40mm](http://us.misumi-ec.com/vona2/detail/110302684350/?Inch=0&CategorySpec=00000042747%3A%3Ab) 
-or [MakerSlide extrusions](https://www.inventables.com/technologies/makerslide) aluminum extrusions.
+20x40mm [standard](http://us.misumi-ec.com/vona2/detail/110302684350/?Inch=0&CategorySpec=00000042747%3A%3Ab) 
+or [MakerSlide](https://www.inventables.com/technologies/makerslide) aluminum extrusions.
 
 <a href="https://raw.githubusercontent.com/wiki/firepick/FireSlide/images/X40NEMA11.jpg">
     <img src="https://raw.githubusercontent.com/wiki/firepick/FireSlide/images/X40NEMA11.jpg" height=200px></a>
