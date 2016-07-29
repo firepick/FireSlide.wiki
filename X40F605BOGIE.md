@@ -1,6 +1,6 @@
 ### Y-axis Bogie for 20x40mm Z-axis
-A pair of bogies fixed to a vertical 20x40mm aluminum extrusion forms a sliding right-angle joint
-with a 20x40 or 20x60mm horizonal aluminum extrusion.
+A pair of bogies fixed to a vertical 20x40mm aluminum extrusion pinches
+a horizontal aluminum extrusion in a sliding joint for a y-axis gantry.
 
 <a href="https://raw.githubusercontent.com/wiki/firepick/FireSlide/images/X40F605BOGIE.jpg">
     <img src="https://raw.githubusercontent.com/wiki/firepick/FireSlide/images/X40F605BOGIE.jpg" height=200px></a>
@@ -11,7 +11,7 @@ with a 20x40 or 20x60mm horizonal aluminum extrusion.
 Stepper mount is 3D printable in PLA and has the following features:
 
 * **fastens with pair of M5 flathead screws** 
-* **belt-tensioning slots** accommodate a slotted screwdriver used as a lever
+* **flanged ball bearings** lock joint into place precisely with minimum friction
 
 ### Required
 A pair of bogies requires:
