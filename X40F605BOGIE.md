@@ -1,4 +1,4 @@
-### Y/Z-axis Bogie for 20x40mm Extrusions
+### Y Gantry Bogie for 20x40mm Extrusions
 
 The X40F605BOGIE works much like a [railway bogie](https://en.wikipedia.org/wiki/Bogie), 
 which is the flanged-wheeled chassis on which railway cars ride. 
