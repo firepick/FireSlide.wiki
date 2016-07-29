@@ -1,7 +1,7 @@
 ### Y/Z-axis Bogie for 20x40mm Extrusions
 
 The X40F605BOGIE works much like a [railway bogie](https://en.wikipedia.org/wiki/Bogie), 
-which is the flanged wheeled chassis on which railway cars ride. 
+which is the flanged-wheeled chassis on which railway cars ride. 
 Instead of a railway car, we have a vertical 20x40mm extrusion for mounting arbitrary
 payloads. Instead of railway wheels, we use flanged 5x14x5 F605 bearings. Instead
 of a railway, we simply use a length of horizontal 20x40mm extrusion pinched between a pair
