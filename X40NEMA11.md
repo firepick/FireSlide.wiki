@@ -17,7 +17,6 @@ Stepper mount is 3D printable in PLA and has the following features:
 * **belt idler** guides belt into extrusion channel used as belt return
 * **fastens with pair of M5 screws** on side or bottom of mount.
 * **belt-tensioning slots** accommodate a slotted screwdriver used as a lever
-* **MakerSlide compatible** or use standard 20x40mm extrusions
 * **optical limit stop mount** for standard RepRap optical limit switch
 
 ### Required
