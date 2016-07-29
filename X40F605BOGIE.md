@@ -1,12 +1,21 @@
 ### Y-axis Bogie for 20x40mm Z-axis
-A pair of bogies fixed to a vertical 20x40mm aluminum extrusion pinches
-a horizontal aluminum extrusion in a sliding joint for a y-axis gantry.
+
+The X40F605BOGIE works much like a railway ['bogie"](https://en.wikipedia.org/wiki/Bogie), 
+which is the flanged wheeled chassis on which railway cars ride. 
+Instead of a railway car, we have a vertical 20x40mm extrusion for mounting arbitrary
+payloads. Instead of railway wheels, we use flanged 5x14x5 F605 bearings. Instead
+of a railway, we simply use a length of horizontal 20x40mm extrusion pinched between a pair
+of X40F605BOGIEs.
+
+The use of flanged bearings is critical for precise motion with low friction. However, note that
+the bottom bogie is designed to touch and slide along the extrusion--apply grease 
+here to minimize sliding friction.
 
 <a href="https://raw.githubusercontent.com/wiki/firepick/FireSlide/images/X40F605BOGIE.jpg">
     <img src="https://raw.githubusercontent.com/wiki/firepick/FireSlide/images/X40F605BOGIE.jpg" height=200px></a>
 
 * [3D print view](https://github.com/firepick/FireSlide/blob/master/STL/X40F605BOGIE.stl)
-* [video]()
+* [video](https://www.youtube.com/watch?v=q319IXjp7CQ)
 
 ### Function
 Stepper mount is 3D printable in PLA and has the following features:
