@@ -16,7 +16,7 @@ Stepper mount is 3D printable in PLA and has the following features:
 * **integrated thermal isolation washers** allows PLA mount to be used with steppers as hot as 135&deg;F. Decrease stepper driver current or change 3DP filament material to stay below [HDT](https://en.wikipedia.org/wiki/Heat_deflection_temperature).
 * **belt idler** guides belt into extrusion channel used as belt return
 * **fastens with pair of M5 screws** on side or bottom of mount.
-* **belt-tensioning slots** accommodate a flathead screwdriver used as a lever
+* **belt-tensioning slots** accommodate a slotted screwdriver used as a lever
 * **MakerSlide compatible** or use standard 20x40mm extrusions
 * **optical limit stop mount** for standard RepRap optical limit switch
 
