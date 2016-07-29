@@ -6,5 +6,5 @@ use standard 20mm aluminum extrusions as linear motion guides, which means you c
 attach them to any other 20mm extrusion to build whatever you want.
 
 | FireSlide | Image |
-| +---- | +---- |
+| :---- | :---- |
 | [X40Y Y-axis gantry](X40Y) | <img src="https://raw.githubusercontent.com/wiki/firepick/FireSlide/images/X40Y.jpg" height=100px>
