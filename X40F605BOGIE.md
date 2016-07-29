@@ -6,6 +6,7 @@ a horizontal aluminum extrusion in a sliding joint for a y-axis gantry.
     <img src="https://raw.githubusercontent.com/wiki/firepick/FireSlide/images/X40F605BOGIE.jpg" height=200px></a>
 
 * [3D print view](https://github.com/firepick/FireSlide/blob/master/STL/X40F605BOGIE.stl)
+* [video]()
 
 ### Function
 Stepper mount is 3D printable in PLA and has the following features:
