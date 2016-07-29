@@ -25,9 +25,9 @@ Stepper mount is 3D printable in PLA and has the following features:
 * **M5x10mm screw** (2)
 * **M5 extrusion nut** (2)
 * **GT2 20T pulley for 5mm shaft** (1)
-* **5x10x4mm ball bearing such as MR105ZZ (2)
+* **5x10x4mm ball bearing** such as MR105ZZ (2)
 * **NEMA 11 stepper motor with 5mm shaft** (1)
-* **M2.5x10mm scre** (4)
+* **M2.5x10mm screw** (4)
 
 ### See Also
 
