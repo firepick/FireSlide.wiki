@@ -38,3 +38,12 @@ A pair of bogies requires:
 * **Flanged 5x14x5 ball bearing** such as F605 (4)
 
 ### See Also
+
+* [X40Y](X40Y)
+* [X40F605BOGIE](X40F605BOGIE)
+* [YFLAG](YFLAG)
+* [X40NEMA14](X40NEMA14)
+* [X40NEMA11](X40NEMA11)
+* [X40IDL](X40IDL)
+
+
