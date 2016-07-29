@@ -18,11 +18,11 @@ here to minimize sliding friction.
 * [video](https://www.youtube.com/watch?v=q319IXjp7CQ)
 
 ### Function
-Consider the following for best function:
+Features and functional considerations:
 
 * **PLA printable** 
 * **two X40F605BOGIEs are required** to pinch horizontal extrusion securely. Fix the top bogie first as desired and then slide the bottom bogie up to lock the gantry in place.
-* **flanged ball bearings** lock joint into place precisely with minimum friction
+* **flanged ball bearings** lock joint into place precisely with minimum friction.
 * **grease lower contact point** to minimize sliding friction between bottom bogie and extrusion.
 * **M5 locknut** should not be overtightened or bearing will seize.
 * **3DP M5 washers** included in STL may be used to free bearings that seize when touching the M5 fastener head.
