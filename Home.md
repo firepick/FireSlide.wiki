@@ -8,3 +8,7 @@ attach them to any other 20mm extrusion to build whatever you want.
 ### [X40Y Y-axis gantry](X40Y) 
 <a href="X40Y">
 <img src="https://raw.githubusercontent.com/wiki/firepick/FireSlide/images/X40Y.jpg" height=100px></a>
+
+### [F605H slider](F605H) 
+<a href="F605H">
+<img src="https://raw.githubusercontent.com/wiki/firepick/FireSlide/images/F605H.jpg" height=100px></a>
