@@ -11,4 +11,4 @@ attach them to any other 20mm extrusion to build whatever you want.
 
 ### [F605H slider](F605H) 
 <a href="F605H">
-<img src="https://raw.githubusercontent.com/wiki/firepick/FireSlide/images/F605H.jpg" height=100px></a>
+<img src="https://raw.githubusercontent.com/wiki/firepick/FireSlide/images/F605H-b.jpg" height=100px></a>
